@@ -4,14 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TooToo</title>
-<meta name="description" content="Content brought to you by TooToo, the single-file GitHub repository viewer.">
+<title>HH Documents</title>
+<meta name="description" content="Historical books, publications and documents about Heritage on the Marina, formerly the San Francisco Ladies' Protection and Relief Society.">
 <meta name="tootoo-release" content="r7">
 <meta name="tootoo-built" content="2026-12-12 12:25">
 
 <!-- TOOTOO-CONFIG-START: your settings. Updates carry this block forward unchanged. -->
 <script>
 window.TOOTOO_CONFIG = {
+  description: "Historical books, publications and documents about Heritage on the Marina, formerly the San Francisco Ladies' Protection and Relief Society.",
   "owner": "heritage-happenings",
   "repo": "documents",
   "appName": "HH Documents",
